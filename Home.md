@@ -1,0 +1,97 @@
+# O2M blind test how to 
+
+## For blind tests players
+
+### How to print the rules
+
+To print the rules use the `!bt rules` command
+
+### How to join a blind test
+
+Blind tests in o2m uses two channel a textual one and a vocal one.
+
+After a guild member inits the blind tests,you must join **both** *vocal* channel and *textual* channel.
+
+Use the the command `!bt join` in the textual channel to join the blind test, the bot will add a :ok_hand: reaction to your message in response.
+
+### How to play ?
+
+After joining and when everything is ready, the blind test master will start the session. Listen to the music played in the vocal channel and write down your answer in the textual channel.
+
+4 types of response will work 
+
+- `artist title`
+- `title artist`
+- `artist`
+- `title`
+
+The first player finding artist or title or both earned points : 
+
+- **both** : you find both the artist and the title in the same message, 6 points
+- **artist** : you find the artist, 2 points
+- **title** : you find the title, 2 points
+
+### How to pass the song ?
+
+If you want to pass the song use the `!bt pass command`.
+To skip to the next guess, you must **wait** until **everyone** decides to skip. The funny thing is that, even if you passed, you can always participate for the current guess.
+
+### How to... ?
+
+#### See rankings
+
+`!bt ranking`
+
+#### Leave a blind test
+
+`!bt leave`
+
+#### See if a blind test is running ?
+
+`!bt status`
+
+#### Get help ?
+
+`!bt help`
+
+## For blind tests administrators
+
+### How to initialize a blind test ?
+
+o2m uses `youtube-dl` and `ffmpeg` to get the song data and blind tests are playlists formated in a **CSV** file.
+
+Each line in the CSV file (except the one starting with `#` considered as comments), is a blind test entry.
+
+Each line **must be** in the form `url.youtube.com,artist,title`.
+
+The **artist field** also support aliases separated with `|`, for example
+
+```
+https://youtu.be/Tq8u0uDK61E,between the buried and me|btbam,condemned to the gallows
+```
+
+Beware, song titles **don't support** aliases
+
+Time shift is also supported, 
+
+```
+https://youtu.be/Tq8u0uDK61E?t=143,between the buried and me|btbam,condemned to the gallows
+```
+
+When your file is ready, start a private conversation with the bot and upload the file as attachement of the current message, add `!bt init` in the message description to trigger the blind test init.
+
+o2m will start downloader process, send message to textual channel, join the vocal channel and informs about downloader updates.
+
+### How to start a blind test ?
+
+When everything is ready, o2m will send a message in the textual channel to informs everyone that it's ready to go.
+
+Starts the blind test with
+
+```
+!bt start
+```
+
+### How to destroy a blind test ?
+
+By default a blind test leave after the last guess so eveyone can fetch ranking. To destroy it use `!bt destroy` at any time.
