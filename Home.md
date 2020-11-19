@@ -27,9 +27,10 @@ After joining and when everything is ready, the blind test master will start the
 
 The first player finding artist or title or both earned points : 
 
-- **both** : you find both the artist and the title in the same message, 6 points
+- **both** : you find both the artist and the title in the same message, 8 points
 - **artist** : you find the artist, 2 points
-- **title** : you find the title, 2 points
+- **title** : you find the title, 3 points
+
 
 ### How to pass the song ?
 
