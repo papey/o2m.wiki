@@ -66,13 +66,11 @@ Each line in the CSV file (except the one starting with `#` considered as commen
 
 Each line **must be** in the form `url.youtube.com,artist,title`.
 
-The **artist field** also support aliases separated with `|`, for example
+Both the **artist field** and the **title field** support aliases separated with `|`, for example
 
 ```
 https://youtu.be/Tq8u0uDK61E,between the buried and me|btbam,condemned to the gallows
 ```
-
-Beware, song titles **don't support** aliases
 
 Time shift is also supported, 
 
