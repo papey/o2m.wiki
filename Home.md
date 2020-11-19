@@ -31,6 +31,7 @@ The first player finding artist or title or both earned points :
 - **artist** : you find the artist, 2 points
 - **title** : you find the title, 3 points
 
+The bot will interact with the channel using reaction emoji.
 
 ### How to pass the song ?
 
