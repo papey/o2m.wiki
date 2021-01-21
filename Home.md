@@ -56,7 +56,7 @@ To skip to the next guess, you must **wait** until **everyone** decides to skip.
 
 `!bt help`
 
-## For blind tests administrators
+## For blind tests authors
 
 ### How to initialize a blind test ?
 
@@ -81,6 +81,22 @@ https://youtu.be/Tq8u0uDK61E?t=143,between the buried and me|btbam,condemned to 
 When your file is ready, start a private conversation with the bot and upload the file as attachement of the current message, add `!bt init` in the message description to trigger the blind test init.
 
 o2m will start downloader process, send message to textual channel, join the vocal channel and informs about downloader updates.
+
+### How to validate a playlist file
+
+1. start a private discussion with the bot
+
+
+2. attach the csv file with a content message equal to `!bt check`
+
+![!bt check](./img/check.png)
+
+3. and voila
+
+![!bt check](./img/valid.png)
+
+If an error occured, a best effort error message try to will explain the failure.
+Contact an administrator if needed.
 
 ### How to start a blind test ?
 
