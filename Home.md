@@ -84,7 +84,7 @@ o2m will start downloader process, send message to textual channel, join the voc
 
 #### Advanced customization
 
-A magic configuration line can be used to change blind test rules and configuration.
+A magic configuration line can be added (first playlist line) to change blind test rules and configuration.
 
 `!customize,f1:=value,f2:=value,guess_duration:=X,transition_duration:=Y`
 
@@ -94,6 +94,12 @@ Where
 - `f2` describe second field value (defaulted to **title**)
 - `guess_duration` to change guess duration (in seconds, defaulted to **45s**)
 - `transition_duration` to change transition duration (in seconds, defaulted to **15s**)
+
+To illustrate
+
+`!customize,f1:=artist,f2:=title,guess_duration:=45,transition_duration:=15`
+
+Note that except for `!customize`, key/value pairs order does not matter.
 
 If you omit some key/value pairs, defaults will be used.
 
