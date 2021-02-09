@@ -82,6 +82,21 @@ When your file is ready, start a private conversation with the bot and upload th
 
 o2m will start downloader process, send message to textual channel, join the vocal channel and informs about downloader updates.
 
+#### Advanced customization
+
+A magic configuration line can be used to change blind test rules and configuration.
+
+`!customize,f1:=value,f2:=value,guess_duration:=X,transition_duration:=Y`
+
+Where
+
+- `f1` describe first field value (defaulted to **artist**)
+- `f2` describe second field value (defaulted to **title**)
+- `guess_duration` to change guess duration (in seconds, defaulted to **45s**)
+- `transition_duration` to change transition duration (in seconds, defaulted to **15s**)
+
+If you omit some key/value pairs, defaults will be used.
+
 ### How to validate a playlist file
 
 1. start a private discussion with the bot
