@@ -94,6 +94,7 @@ Where
 - `f2` describe second field value (defaulted to **title**)
 - `guess_duration` to change guess duration (in seconds, defaulted to **45s**)
 - `transition_duration` to change transition duration (in seconds, defaulted to **15s**)
+- `error_treshold` to change error rate when gessing (in %, from 0 to 100, recommended range 5+% to -20%)
 
 To illustrate
 
