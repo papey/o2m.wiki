@@ -86,12 +86,15 @@ o2m will start downloader process, send message to textual channel, join the voc
 
 A magic configuration line can be added (first playlist line) to change blind test rules and configuration.
 
-`!customize,f1:=value,f2:=value,guess_duration:=X,transition_duration:=Y`
+`!customize,f1:=value,f2:=value,guess_duration:=X,transition_duration:=Y,f1_scoring:=value,f2_scoring:=value,both_scoring:=value`
 
 Where
 
 - `f1` describe first field value (defaulted to **artist**)
 - `f2` describe second field value (defaulted to **title**)
+- `f1_scoring` describe points when first field value is found
+- `f2_scoring` describe points when second field value is found
+- `both_scoring` describe points when both field are found
 - `guess_duration` to change guess duration (in seconds, defaulted to **45s**)
 - `transition_duration` to change transition duration (in seconds, defaulted to **15s**)
 - `error_treshold` to change error rate when gessing (in %, from 0 to 100, recommended range 5+% to -20%)
