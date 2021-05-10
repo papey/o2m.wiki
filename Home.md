@@ -92,9 +92,9 @@ Where
 
 - `f1` describe first field value (defaulted to **artist**)
 - `f2` describe second field value (defaulted to **title**)
-- `f1_scoring` describe points when first field value is found
-- `f2_scoring` describe points when second field value is found
-- `both_scoring` describe points when both field are found
+- `f1_scoring` describe points when first field value is found (defaulted to **2**)
+- `f2_scoring` describe points when second field value is found (defaulted to **3**)
+- `both_scoring` describe points when both field are found (defaulted to **8**)
 - `guess_duration` to change guess duration (in seconds, defaulted to **45s**)
 - `transition_duration` to change transition duration (in seconds, defaulted to **15s**)
 - `error_treshold` to change error rate when gessing (in %, from 0 to 100, recommended range 5+% to -20%)
