@@ -97,7 +97,7 @@ Where
 - `both_scoring` describe points when both field are found (defaulted to **8**)
 - `guess_duration` to change guess duration (in seconds, defaulted to **45s**)
 - `transition_duration` to change transition duration (in seconds, defaulted to **15s**)
-- `error_treshold` to change error rate when gessing (in %, from 0 to 100, recommended range 5+% to -20%)
+- `error_threshold` to change error rate when gessing (in %, from 0 to 100, recommended range 5+% to -20%)
 
 To illustrate
 
