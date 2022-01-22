@@ -136,3 +136,17 @@ Starts the blind test with
 ### How to destroy a blind test ?
 
 By default a blind test leave after the last guess so eveyone can fetch ranking. To destroy it use `!bt destroy` at any time.
+
+### How to create a blind test event ?
+
+Using the new sechedule event feature, you can now create blind tests events directly from the bot.
+
+```
+!bt events create 2022-11-29@22:00 My super blindtest !"
+```
+
+With the date formated as `YYYY-11-DD@hh:mm`
+
+You can now use `!bt events list` to list all events. Now, users can freely join the event by using the Discord UI.
+
+When a blind test is about to start, just launch `!bt events start @ID` where ID comes from `list` command. Doing so will auto-join all users for this event to the party.
